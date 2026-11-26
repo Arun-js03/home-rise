@@ -6,6 +6,7 @@ import WhyChooseUs from "./components/WhyChoose";
 import ConstructionProcess from "./components/HowItWork";
 import Testimonials from "./components/Testimonial";
 import NewsBlog from "./components/Blog";
+import AboutSection from "./components/AboutOne";
 
 export function App() {
   return (
@@ -16,7 +17,7 @@ export function App() {
       <main>
         {/* 2. Banner section */}
         <BannerSec />
-
+        <AboutSection />
         {/* 3. About Company section */}
         <About />
         <WhyChooseUs />
