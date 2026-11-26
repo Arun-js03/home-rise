@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-yellow: #f4c03b;
+  --color-brand-yellow-hover: #e0ac28;
+  --color-brand-navy: #243344;
+  --color-brand-dark: #1b2735;
+  --color-brand-gray: #6b829d;
+  --color-brand-light-gray: #f8f9fa;
+  --color-brand-border: #e9eaec;
+  --font-heading: "Exo", sans-serif;
+  --font-body: "Public Sans", sans-serif;
+  --font-menu-font: "Exo", sans-serif;
+}
+
+:root {
+  font-family: "Public Sans", sans-serif;
+  color: #243344;
+  background-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: "Public Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Exo", sans-serif;
+}
+.menu-font {
+  font-family: "Exo", sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
